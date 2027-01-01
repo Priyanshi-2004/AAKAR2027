@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { useRegister } from "../context/RegisterContext";
+import AakarLogo from "./AakarLogo";
 
 const LINKS = [
   { label: "Home", href: "#home" },
@@ -40,7 +41,7 @@ export default function Navbar() {
         transition={{ duration: 0.9, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
       >
         <a className="brand" href="#home" onClick={() => setMenuOpen(false)}>
-          <span className="brand-mark">A</span>
+          <AakarLogo size={44} className="brand-svg" />
           <span className="brand-copy">
             <b>AAKAR</b>
             <small>NATIONAL INSTITUTE OF TECHNOLOGY</small>

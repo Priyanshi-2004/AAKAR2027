@@ -1,4 +1,5 @@
 import { Instagram, Linkedin, Mail, MapPin, Phone, Twitter, Youtube } from "lucide-react";
+import AakarLogo from "./AakarLogo";
 
 const NAV = [
   { label: "Home", href: "#home" },
@@ -21,7 +22,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="footer-top">
         <a className="brand" href="#home">
-          <span className="brand-mark">A</span>
+          <AakarLogo size={44} className="brand-svg" />
           <span className="brand-copy">
             <b>AAKAR</b>
             <small>THE FESTIVAL OF TECHNOLOGY, CREATIVITY &amp; CULTURE</small>

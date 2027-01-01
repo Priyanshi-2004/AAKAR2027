@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
+import AakarLogo from "./AakarLogo";
 
 const PHRASES = ["INITIALISING PORTALS", "CALIBRATING NEON GRID", "ENTERING AAKAR 2027"];
 
@@ -54,7 +55,7 @@ export default function Preloader({ onComplete }) {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
         >
-          A
+          <AakarLogo size={52} />
         </motion.span>
         <div className="preloader-word">AAKAR</div>
         <div className="preloader-bar" aria-hidden="true">
