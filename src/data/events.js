@@ -1,0 +1,237 @@
+// Demo event data — replace with the official AAKAR 2027 event list.
+// Image seeds point at royalty-free placeholder photography (picsum.photos).
+
+export const EVENT_FILTERS = ["All", "Technical", "Cultural", "Creative", "Entertainment"];
+
+export const CATEGORY_META = {
+  Technical: { label: "TECH", tone: "red" },
+  Cultural: { label: "CULTURE", tone: "purple" },
+  Creative: { label: "CREATIVE", tone: "blue" },
+  Entertainment: { label: "PRO", tone: "pink" },
+};
+
+const img = (seed, w = 900, h = 640) =>
+  `https://picsum.photos/seed/${seed}/${w}/${h}?grayscale`;
+
+export const EVENTS = [
+  {
+    id: "code-decode",
+    number: "01",
+    name: "Code // Decode",
+    category: "Technical",
+    date: "21 MAY",
+    time: "10:00 AM",
+    venue: "Innovation Lab",
+    tone: "red",
+    image: img("aakar-code"),
+    description: "Build, break and rethink what technology can do.",
+    details:
+      "A high-pressure competitive programming showdown. Contestants race through algorithmic challenges, debugging traps and optimisation puzzles as the clock burns down.",
+    rules: [
+      "Teams of up to two members.",
+      "Three rounds: logic, debugging and build.",
+      "Internet access is limited to official documentation.",
+      "Judges' decisions are final.",
+    ],
+  },
+  {
+    id: "hack-the-future",
+    number: "02",
+    name: "Hack The Future",
+    category: "Technical",
+    date: "21 MAY",
+    time: "11:30 AM",
+    venue: "Innovation Lab",
+    tone: "red",
+    image: img("aakar-hack"),
+    description: "A 6-hour hackathon for teams with unreasonable ideas.",
+    details:
+      "Pitch, prototype and present. Teams get six intense hours, mentor checkpoints and a live demo stage in front of the festival crowd.",
+    rules: [
+      "Teams of three to four members.",
+      "Prototypes must be started during the event window.",
+      "Live demo of maximum five minutes per team.",
+      "Open theme — anything that improves campus life wins bonus points.",
+    ],
+  },
+  {
+    id: "robowars",
+    number: "03",
+    name: "RoboWars",
+    category: "Technical",
+    date: "21 MAY",
+    time: "02:00 PM",
+    venue: "Tech Arena",
+    tone: "red",
+    image: img("aakar-robo"),
+    description: "Custom bots collide in a neon-lit battle cage.",
+    details:
+      "Engineered machines fight for supremacy in the arena. Judges score on design, control and aggression across knockout rounds.",
+    rules: [
+      "Bots must pass a safety inspection before combat.",
+      "Weight limit: 8 kg per bot.",
+      "Three-minute matches with one restart allowed.",
+      "Arena hazards activate every 60 seconds.",
+    ],
+  },
+  {
+    id: "ai-arena",
+    number: "04",
+    name: "AI Arena",
+    category: "Technical",
+    date: "22 MAY",
+    time: "09:30 AM",
+    venue: "Tech Zone",
+    tone: "red",
+    image: img("aakar-ai"),
+    description: "Prompt engineering and ML challenges under neon lights.",
+    details:
+      "A demonstration-heavy contest where teams train, tune and showcase machine learning models on surprise datasets revealed on stage.",
+    rules: [
+      "Individual or duo participation.",
+      "Datasets are revealed at the start of each round.",
+      "Submissions are judged on accuracy and clarity of explanation.",
+      "Pre-trained weights are permitted.",
+    ],
+  },
+  {
+    id: "design-district",
+    number: "05",
+    name: "Design District",
+    category: "Creative",
+    date: "22 MAY",
+    time: "11:00 AM",
+    venue: "Creative Hub",
+    tone: "blue",
+    image: img("aakar-design"),
+    description: "A playground for ideas, interfaces and visual craft.",
+    details:
+      "Live design battles where participants craft brand systems, posters and product screens around a brief revealed on the spot.",
+    rules: [
+      "Individual participation only.",
+      "Design tools of choice are allowed.",
+      "Assets must be original — no template packs.",
+      "Two rounds: poster round and live product round.",
+    ],
+  },
+  {
+    id: "shutter-speed",
+    number: "06",
+    name: "Shutter Speed",
+    category: "Creative",
+    date: "22 MAY",
+    time: "01:00 PM",
+    venue: "Campus Wide",
+    tone: "blue",
+    image: img("aakar-photo"),
+    description: "Capture the festival's raw energy through a lens.",
+    details:
+      "An on-the-spot photography contest. Participants document the festival across themed categories and submit a curated set of frames.",
+    rules: [
+      "Smartphones and cameras are both allowed.",
+      "Six themed frames must be submitted within three hours.",
+      "Minimal editing only — no composites.",
+      "Every frame must be shot inside the festival campus.",
+    ],
+  },
+  {
+    id: "invention-lab",
+    number: "07",
+    name: "Invention Lab",
+    category: "Creative",
+    date: "22 MAY",
+    time: "03:00 PM",
+    venue: "Creative Hub",
+    tone: "blue",
+    image: img("aakar-invent"),
+    description: "Pitch the wildest viable idea on the main stage.",
+    details:
+      "A shark-tank style innovation pitch. Teams present solutions to real problems in front of a live audience and a panel of judges.",
+    rules: [
+      "Pitch decks of maximum eight slides.",
+      "Four minutes to pitch, three minutes of questions.",
+      "Prototypes or demos earn additional points.",
+      "Open to all departments.",
+    ],
+  },
+  {
+    id: "neon-feet",
+    number: "08",
+    name: "Neon Feet",
+    category: "Cultural",
+    date: "21 MAY",
+    time: "04:30 PM",
+    venue: "Open Air Stage",
+    tone: "purple",
+    image: img("aakar-dance"),
+    description: "Solo and crew dance battles under stage lasers.",
+    details:
+      "Street, classical and fusion styles collide in a knockout championship judged by professional choreographers.",
+    rules: [
+      "Solo (2 minutes) and crew (4 minutes) categories.",
+      "Track lists must be submitted 24 hours prior.",
+      "Props must be flameless and stage-safe.",
+      "Live audience voting counts for 20% of the score.",
+    ],
+  },
+  {
+    id: "voice-of-aakar",
+    number: "09",
+    name: "Voice Of AAKAR",
+    category: "Cultural",
+    date: "22 MAY",
+    time: "02:30 PM",
+    venue: "Main Auditorium",
+    tone: "purple",
+    image: img("aakar-music"),
+    description: "The festival's flagship singing championship.",
+    details:
+      "From soulful acoustic sets to full-band performances, vocalists compete across two rounds for the title of Voice of AAKAR.",
+    rules: [
+      "Solo and duet categories.",
+      "Backing tracks are allowed; lead vocals must be live.",
+      "Maximum performance length of four minutes.",
+      "Language of performance is unrestricted.",
+    ],
+  },
+  {
+    id: "pro-night",
+    number: "10",
+    name: "Pro Night",
+    category: "Entertainment",
+    date: "21 MAY",
+    time: "07:00 PM",
+    venue: "Open Air Stage",
+    tone: "pink",
+    image: img("aakar-pronight"),
+    description: "A high-energy night of music, lights and live performances.",
+    details:
+      "The festival finale of day one. A headline DJ set, live bands and a laser-lit crowd that carries the night until late.",
+    rules: [
+      "Entry with a valid festival pass only.",
+      "Gates close at 08:30 PM.",
+      "No professional cameras inside the pit zone.",
+      "Artist lineup is revealed on the festival social handles.",
+    ],
+  },
+  {
+    id: "closing-ceremony",
+    number: "11",
+    name: "Grand Finale",
+    category: "Entertainment",
+    date: "22 MAY",
+    time: "05:30 PM",
+    venue: "Main Arena",
+    tone: "pink",
+    image: img("aakar-finale"),
+    description: "Trophies, winners and one last stage moment together.",
+    details:
+      "The closing ceremony crowns every champion, reveals the overall championship trophy and ends the festival on a fireworks-lit high.",
+    rules: [
+      "Open to all registered participants.",
+      "Prize distribution begins sharp at 05:30 PM.",
+      "Team captains collect trophies on stage.",
+      "After-party pass distribution follows the ceremony.",
+    ],
+  },
+];
