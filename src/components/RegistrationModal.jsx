@@ -93,7 +93,7 @@ export default function RegistrationModal() {
                 </p>
 
                 <form onSubmit={submit} noValidate>
-                  <label className={errors.name ? "field-error" : ""}>
+                  <label className={`full-width${errors.name ? " field-error" : ""}`}>
                     Full name
                     <input value={form.name} onChange={set("name")} placeholder="Your full name" autoComplete="name" />
                     {errors.name && <span className="field-message">{errors.name}</span>}
@@ -111,13 +111,13 @@ export default function RegistrationModal() {
                     {errors.college && <span className="field-message">{errors.college}</span>}
                   </label>
 
-                  <label className={errors.phone ? "field-error" : ""}>
+                  <label className={`full-width${errors.phone ? " field-error" : ""}`}>
                     Phone number
                     <input type="tel" value={form.phone} onChange={set("phone")} placeholder="+91 98765 43210" autoComplete="tel" />
                     {errors.phone && <span className="field-message">{errors.phone}</span>}
                   </label>
 
-                  <label className={errors.event ? "field-error" : ""}>
+                  <label className={`full-width${errors.event ? " field-error" : ""}`}>
                     Interested event
                     <select value={form.event} onChange={set("event")}>
                       <option value="">Choose an event…</option>
